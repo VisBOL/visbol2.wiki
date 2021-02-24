@@ -1,4 +1,4 @@
-VisBOL is published as two packages on [npm](https://www.npmjs.com/): 'visbol', which is VisBOL's back-end, and 'visbol-react', which is VisBOL's front-end. In order to publish these packages, you will need to make sure you've [installed npm](https://www.npmjs.com/get-npm).
+VisBOL is published as two packages on [npm](https://www.npmjs.com/): [`visbol`](https://www.npmjs.com/package/visbol), which is VisBOL's back-end, and [`visbol-react`](https://www.npmjs.com/package/visbol-react), which is VisBOL's front-end. In order to publish these packages, you will need to make sure you've [installed npm](https://www.npmjs.com/get-npm).
 
 To publish the latest version of the back-end:
 
