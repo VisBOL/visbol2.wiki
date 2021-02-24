@@ -9,7 +9,7 @@ Example rendering by VisBOL 2 of a genetic circuit
 # Installation & Use
 * [Basic Installation](https://github.com/VisBOL/visbol2/wiki/Basic-installation)
 * [Cloning from GitHub](https://github.com/VisBOL/visbol2/wiki/Cloning-from-GitHub)
-* Using VisBOL
+* [Using VisBOL in a Project](https://github.com/VisBOL/visbol2/wiki/Using-VisBOL-in-a-Project)
 * Example Website
 
 # For Developers
