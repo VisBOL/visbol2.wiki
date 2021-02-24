@@ -13,4 +13,4 @@ VisBOL 2 is published as two packages on [npm](https://www.npmjs.com/). These tw
 `yarn add visbol`<br/>
 `yarn add visbol-react`<br/>
 
-You are now ready to use VisBOL in your project! See our guide for using VisBOL here.
+You are now ready to use VisBOL in your project! See our guide for using VisBOL [here](https://github.com/VisBOL/visbol2/wiki/Using-VisBOL-in-a-Project).
