@@ -14,6 +14,6 @@ Example rendering by VisBOL 2 of a genetic circuit:
 # For Developers
 * [Contributing to VisBOL](https://github.com/VisBOL/visbol2/wiki/Contributing-to-VisBOL)
 * [VisBOL Architecture](https://github.com/VisBOL/visbol2/wiki/VisBOL-Architecture)
-* Publishing VisBOL
+* [Publishing VisBOL](https://github.com/VisBOL/visbol2/wiki/Publishing-VisBOL)
 
 
