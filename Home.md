@@ -13,7 +13,7 @@ Example rendering by VisBOL 2 of a genetic circuit:
 
 # For Developers
 * Contributing to VisBOL
-* VisBOL Architecture
+* [VisBOL Architecture](https://github.com/VisBOL/visbol2/wiki/VisBOL-Architecture)
 * Publishing VisBOL
 
 
