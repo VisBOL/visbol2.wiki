@@ -21,4 +21,25 @@ In the process of preparing the display (see prepareDisplay method description a
 
 ## [Front-end](https://github.com/VisBOL/visbol2/tree/master/frontend)
 
-VisBOL's front-end is a [React](https://reactjs.org/) component. 
+VisBOL's front-end was built using [React](https://reactjs.org/). It utilizes a number of custom React components to generate a visualization of a genetic circuit in the form of an SVG.
+
+### React Components
+
+#### [Rendering](https://github.com/VisBOL/visbol2/blob/master/frontend/lib/Rendering.js)
+This is the top-level React component for VisBOL's front-end. It assembles all of the part, interaction, and backbone glyphs together.
+
+#### [GlyphRenderer](https://github.com/VisBOL/visbol2/blob/master/frontend/lib/GlyphRenderer.js)
+This component renders glyphs in their correct location based on the svg and coordinates provided as props.
+
+#### [HookRenderer](https://github.com/VisBOL/visbol2/blob/master/frontend/lib/HookRenderer.js)
+This component renders interaction arrows in their corresponding locations.
+
+#### [Backbone](https://github.com/VisBOL/visbol2/blob/master/frontend/lib/Backbone.js)
+This component renders the backbone (or multiple backbones) for the circuit(s).
+
+#### [Navigator](https://github.com/VisBOL/visbol2/blob/master/frontend/lib/Navigator.js)
+This component renders the "VisBOL Navigator", which allows users to adjust the scale of the visualization.
+
+### Rendering Properties
+
+"Properties" of the rendering, such as the font-size and font of part labels, the distance between interactions, the length of part links along the backbone, and the maximum length of labels, are set in the [properties.js](https://github.com/VisBOL/visbol2/blob/master/frontend/lib/properties.js) file.
