@@ -16,5 +16,6 @@ Example rendering by VisBOL 2 of a genetic circuit:
 * Contributing to VisBOL
 * VisBOL Architecture
 * VisBOL's Functions
+* Publishing VisBOL
 
 
