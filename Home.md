@@ -12,7 +12,7 @@ Example rendering by VisBOL 2 of a genetic circuit:
 * [Using VisBOL in a Project](https://github.com/VisBOL/visbol2/wiki/Using-VisBOL-in-a-Project)
 
 # For Developers
-* Contributing to VisBOL
+* [Contributing to VisBOL](https://github.com/VisBOL/visbol2/wiki/Contributing-to-VisBOL)
 * [VisBOL Architecture](https://github.com/VisBOL/visbol2/wiki/VisBOL-Architecture)
 * Publishing VisBOL
 
