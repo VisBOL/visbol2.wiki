@@ -1,4 +1,6 @@
-There are **three main steps** to use VisBOL in your web-based project:
+There are **three main steps** to use VisBOL in your web-based project.
+
+**Important Note:** VisBOL is implemented in JavaScript. Thus, for the following three steps, we will assume that the developer is developing in JavaScript.
 
 ## Step 1: Create a backing data structure (display list) that represents an SBOL file
 Pass an SBOL file in the form of a string to the back-end's [createDisplay](https://github.com/VisBOL/visbol2/blob/master/backend/createDisplay.js) function. This function returns a [JavaScript Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), which will resolve as a "display list" (the backing data structure) that will be used to render the SBOL file.<br/>
