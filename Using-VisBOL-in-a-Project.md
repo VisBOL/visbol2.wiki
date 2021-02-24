@@ -40,5 +40,5 @@ Note: `preparedDisplay` is the JSON object we created in step 2.
 
 For more general information on using React components in non-React web-applications, visit [this documentation](https://reactjs.org/docs/add-react-to-a-website.html).
 
-## Additional Notes
+## Examples
 To view an example of VisBOL 2 being used, one can look at [VisBOL 2's website](https://github.com/VisBOL/visbol2/tree/master/website). This documentation details VisBOL 2's use on the website.
