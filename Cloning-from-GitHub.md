@@ -10,4 +10,4 @@ In some cases, developers may want to make changes VisBOL's code. In order to do
 > 1. Navigate into the front-end directory: `cd ../frontend`
 > 2. Run `npm i` if you're using [npm](https://www.npmjs.com/). Run `yarn install` if you're using [yarn](https://yarnpkg.com/).
 
-You now can edit and use your VisBOL clone! For documentation on using VisBOL, visit [INSERT USE LINK HERE]().
+You now can edit and use your VisBOL clone! For instructions on using VisBOL, visit [this documentation](https://github.com/VisBOL/visbol2/wiki/Using-VisBOL-in-a-Project).
