@@ -4,7 +4,7 @@ Welcome to the VisBOL wiki!
 
 # Installation & Use
 * [Basic Installation](https://github.com/VisBOL/visbol2/wiki/Basic-installation)
-* Installing from GitHub
+* [Cloning from GitHub](https://github.com/VisBOL/visbol2/wiki/Cloning-from-GitHub)
 * Using VisBOL
 * Example Website
 
