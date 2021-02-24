@@ -13,8 +13,8 @@ Example rendering by VisBOL 2 of a genetic circuit
 * Example Website
 
 # For Developers
-* VisBOL Architecture
 * Contributing to VisBOL
+* VisBOL Architecture
 * VisBOL's Functions
 
 
