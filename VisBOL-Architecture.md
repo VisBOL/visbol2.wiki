@@ -1,0 +1,1 @@
+VisBOL's codebase practices a strict separation between the front-end and back-end. The back-end parses SBOL files and extracts relevant data needed to visualize the genetic circuit. The front-end is a React component that uses the data produced by the back-end to render a visualization of the circuit in the form of an SVG.
